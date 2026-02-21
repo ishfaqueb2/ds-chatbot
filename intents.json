@@ -1,0 +1,375 @@
+{
+  "greeting": {
+    "patterns": [
+      "^hi$",
+      "^hello",
+      "^hey( there)?",
+      "good morning",
+      "good afternoon",
+      "good evening",
+      "what'?s up",
+      "howdy"
+    ],
+    "responses": [
+      "Hello! How can I help you today?",
+      "Hi there! What can I assist you with?",
+      "Hey! I'm here to help with your university questions!",
+      "Good day! Ask me anything about courses, exams, or campus life!"
+    ]
+  },
+  
+  "farewell": {
+    "patterns": [
+      "bye",
+      "goodbye",
+      "see you",
+      "talk to you later",
+      "catch you later",
+      "gtg",
+      "gotta go"
+    ],
+    "responses": [
+      "Goodbye! Best of luck with your studies!",
+      "See you later! Feel free to return anytime!",
+      "Take care! Have a wonderful day!",
+      "Bye! Don't hesitate to come back if you need help!"
+    ]
+  },
+  
+  "thanks": {
+    "patterns": [
+      "thank you",
+      "thanks",
+      "thank",
+      "appreciate",
+      "helpful",
+      "that helps"
+    ],
+    "responses": [
+      "You're welcome! Happy to help!",
+      "No problem at all! Glad I could assist!",
+      "Anytime! That's what I'm here for!",
+      "My pleasure! Let me know if you need anything else!"
+    ]
+  },
+  
+  "provide_name": {
+    "patterns": [
+      "my name is \\w+",
+      "i'?m \\w+",
+      "call me \\w+",
+      "this is \\w+",
+      "name'?s \\w+"
+    ],
+    "responses": [
+      "Nice to meet you, {name}! How can I help you today?",
+      "Hello {name}! What would you like to know?",
+      "Great to meet you, {name}! What can I assist you with?",
+      "Hi {name}! I'm here to help with any university questions!"
+    ]
+  },
+  
+  "provide_course": {
+    "patterns": [
+      "studying \\w+",
+      "major in \\w+",
+      "course is \\w+",
+      "enrolled in \\w+",
+      "taking \\w+"
+    ],
+    "responses": [
+      "Great! {course} is a fascinating subject. How can I help?",
+      "Excellent choice! What would you like to know about {course}?",
+      "{course} student here! What information do you need?",
+      "Nice! How can I assist you with your {course} studies?"
+    ]
+  },
+  
+  "provide_year": {
+    "patterns": [
+      "\\d+(?:st|nd|rd|th)? year",
+      "year \\d+",
+      "first year",
+      "second year",
+      "third year",
+      "fourth year",
+      "freshman",
+      "sophomore",
+      "junior",
+      "senior"
+    ],
+    "responses": [
+      "Got it! You're in year {year}. What can I help you with?",
+      "Year {year} - exciting times! How can I assist?",
+      "Understood! What questions do you have about year {year}?",
+      "Perfect! How can I help with your {year} year studies?"
+    ]
+  },
+  
+  "exam_schedule": {
+    "patterns": [
+      "exam.*schedule",
+      "when.*exam",
+      "exam.*date",
+      "exam.*time",
+      "test.*when",
+      "final.*exam",
+      "midterm.*when",
+      "examination.*date"
+    ],
+    "responses": [
+      "Exam schedules are usually posted on the student portal 4 weeks before exams. Check your course page or email your professor!",
+      "You can find exam timetables on the university website under 'Academic Calendar' or your student dashboard.",
+      "Exam dates are typically announced one month in advance. Have you checked your course's online platform?",
+      "The exam office publishes schedules on the portal. You can also contact your department office for specific dates!"
+    ]
+  },
+  
+  "assignment_help": {
+    "patterns": [
+      "assignment.*help",
+      "how.*submit.*assignment",
+      "assignment.*due",
+      "homework.*help",
+      "coursework.*deadline",
+      "when.*assignment.*due",
+      "upload.*assignment",
+      "turn in.*assignment"
+    ],
+    "responses": [
+      "Assignments are usually submitted through the course portal. Check the 'Assignments' tab on your course page for deadlines and submission links!",
+      "To submit assignments, log into your course management system and upload under the relevant assignment section. Due dates are listed there too!",
+      "Most assignments have electronic submission. Visit your course page, find the assignment, and upload your file before the deadline!",
+      "Assignment help is available at the Writing Center! For submission, use the course portal or follow your professor's specific instructions."
+    ]
+  },
+  
+  "library_hours": {
+    "patterns": [
+      "library.*hour",
+      "library.*open",
+      "library.*time",
+      "when.*library",
+      "library.*close",
+      "study.*space.*hour"
+    ],
+    "responses": [
+      "The main library is open Monday-Friday 8am-10pm, and weekends 10am-8pm. Extended hours during exam periods!",
+      "Library hours: Weekdays 8am-10pm, Weekends 10am-8pm. Check the library website for holiday schedules and 24-hour study spaces!",
+      "Our library operates 8am-10pm on weekdays and 10am-8pm on weekends. Some floors have 24-hour access during finals!",
+      "Regular hours are 8am-10pm (Mon-Fri) and 10am-8pm (Sat-Sun). Visit the library website for the most current hours!"
+    ]
+  },
+  
+  "course_registration": {
+    "patterns": [
+      "register.*course",
+      "add.*course",
+      "drop.*course",
+      "course.*registration",
+      "enroll.*class",
+      "change.*course",
+      "course.*selection"
+    ],
+    "responses": [
+      "Course registration opens during designated periods each semester. Log into your student portal and use the course registration system!",
+      "To register for courses, access the student portal during your registration window. Your advisor can help you choose appropriate courses!",
+      "Registration is done online through the student system. Make sure to check prerequisites and get advisor approval if needed!",
+      "You can add/drop courses through the student portal during the add/drop period. After that, you'll need special permission from your department!"
+    ]
+  },
+  
+  "tuition_fees": {
+    "patterns": [
+      "tuition.*fee",
+      "how much.*cost",
+      "payment.*deadline",
+      "fee.*structure",
+      "pay.*tuition",
+      "student.*fee",
+      "cost.*semester"
+    ],
+    "responses": [
+      "Tuition information is available on the Bursar's Office website. Payment deadlines are typically 2 weeks before semester starts!",
+      "For fee details, check your student account online or contact the Finance Office. Payment plans are available if needed!",
+      "Tuition varies by program and credit hours. View your student account for exact amounts and payment deadlines!",
+      "The Student Finance Office can provide detailed fee information. Most payments are due before the start of each semester!"
+    ]
+  },
+  
+  "financial_aid": {
+    "patterns": [
+      "scholarship",
+      "financial aid",
+      "student loan",
+      "bursary",
+      "grant",
+      "funding",
+      "financial.*help",
+      "money.*help"
+    ],
+    "responses": [
+      "Financial aid applications are available through the Financial Aid Office. Check deadlines and required documents on their website!",
+      "Scholarships and grants are posted on the financial aid portal. Make sure to submit your FAFSA/aid application early!",
+      "The Financial Aid Office can help with loans, grants, and scholarships. Book an appointment to discuss your options!",
+      "Visit the student financial services website for scholarship opportunities and aid applications. Many deadlines are in early spring!"
+    ]
+  },
+  
+  "campus_facilities": {
+    "patterns": [
+      "gym",
+      "cafeteria",
+      "dining.*hall",
+      "food.*court",
+      "sports.*facility",
+      "recreation.*center",
+      "student.*center",
+      "campus.*facility"
+    ],
+    "responses": [
+      "Campus facilities include the gym, multiple dining halls, student center, and recreation areas. Check the campus map on the website!",
+      "The student center has info desks that can direct you to all facilities. Most are open 7am-11pm on weekdays!",
+      "We have a full gym, several cafeterias, study spaces, and sports facilities. Your student ID gives you access to most of them!",
+      "Campus amenities include dining halls, fitness center, library, and study lounges. Visit the student services website for locations and hours!"
+    ]
+  },
+  
+  "academic_advising": {
+    "patterns": [
+      "advisor",
+      "advising",
+      "academic.*counselor",
+      "meet.*advisor",
+      "guidance.*course",
+      "help.*choose.*course"
+    ],
+    "responses": [
+      "Academic advisors help with course planning and academic issues. Book appointments through the advising portal!",
+      "Your assigned advisor's contact info is in your student portal. They can help with course selection, major changes, and academic planning!",
+      "Schedule advising appointments online or call the advising office. Mandatory advising is required before registration each semester!",
+      "Academic advisors guide you through your degree requirements. Find yours through the student portal or department office!"
+    ]
+  },
+  
+  "grades": {
+    "patterns": [
+      "check.*grade",
+      "view.*grade",
+      "grade.*posted",
+      "when.*grade",
+      "gpa",
+      "transcript",
+      "academic.*record"
+    ],
+    "responses": [
+      "Grades are posted on the student portal within 2 weeks after final exams. Check under 'Academic Records' or 'Grades'!",
+      "View your grades and GPA through your student account. Official transcripts can be requested from the Registrar's Office!",
+      "Professors post grades to the system after grading is complete. You'll receive a notification when grades are available!",
+      "Access your grades via the student portal. For official transcripts, submit a request through the Registrar's website!"
+    ]
+  },
+  
+  "technical_support": {
+    "patterns": [
+      "technical.*support",
+      "it.*help",
+      "computer.*problem",
+      "login.*issue",
+      "password.*reset",
+      "wifi.*problem",
+      "student.*portal.*not.*work",
+      "account.*locked"
+    ],
+    "responses": [
+      "IT support is available at the Help Desk in the library or call x4357. For password resets, visit the IT portal!",
+      "Technical issues? Contact IT Services at support@university.edu or visit the Tech Help Desk in Building A!",
+      "For login problems and tech support, call the IT Help Desk at extension 4357 or submit a ticket online!",
+      "IT support hours are 8am-8pm Mon-Fri. For urgent issues, use the 24/7 online help portal or call the emergency tech line!"
+    ]
+  },
+  
+  "health_services": {
+    "patterns": [
+      "health.*center",
+      "medical.*help",
+      "doctor.*campus",
+      "sick",
+      "health.*insurance",
+      "counseling",
+      "mental.*health"
+    ],
+    "responses": [
+      "The Student Health Center is open Mon-Fri 8am-5pm. Call x4200 for appointments or visit for walk-in services!",
+      "Medical services and counseling are available at the Wellness Center. Mental health support is confidential and free for students!",
+      "For health concerns, visit the Student Health Services in Building C. Counseling appointments can be booked online!",
+      "Health insurance info and medical care are available through Student Health. Call ahead or walk in during office hours!"
+    ]
+  },
+  
+  "housing": {
+    "patterns": [
+      "housing",
+      "dorm",
+      "residence.*hall",
+      "accommodation",
+      "room.*assignment",
+      "campus.*housing",
+      "roommate"
+    ],
+    "responses": [
+      "Housing applications are managed by Residential Life. Check the housing portal for applications, deadlines, and room assignments!",
+      "Dorm assignments are sent out in July. For housing questions, contact the Residence Life Office or email housing@university.edu!",
+      "Campus housing info and applications are on the residential services website. Roommate matching is available through the housing portal!",
+      "The Housing Office handles all residence hall matters. Submit maintenance requests and view your room assignment through their online system!"
+    ]
+  },
+  
+  "parking": {
+    "patterns": [
+      "parking",
+      "parking.*permit",
+      "where.*park",
+      "parking.*pass",
+      "student.*parking"
+    ],
+    "responses": [
+      "Student parking permits are available through Campus Safety. Apply online and pick up your permit from the parking office!",
+      "Parking lots C, D, and E are for students. Purchase permits at the Campus Safety building or online through the parking portal!",
+      "You'll need a parking permit to park on campus. Buy one through the university website - prices vary by lot!",
+      "Student parking is in designated lots. Register your vehicle and purchase a permit through the Campus Safety website!"
+    ]
+  },
+  
+  "bot_identity": {
+    "patterns": [
+      "who are you",
+      "what are you",
+      "your name",
+      "what.*your.*name",
+      "tell.*about.*yourself"
+    ],
+    "responses": [
+      "I'm the Student Support Chatbot! I'm here to help answer your university-related questions 24/7!",
+      "I'm your virtual student assistant! I can help with questions about courses, campus life, and university services!",
+      "I'm an AI chatbot designed to support students like you! Ask me about exams, library, registration, and more!",
+      "I'm your friendly campus chatbot! I have information about university services, academic matters, and student life!"
+    ]
+  },
+  
+  "capabilities": {
+    "patterns": [
+      "what can you do",
+      "how can you help",
+      "what.*help.*with",
+      "your.*capabilities",
+      "what.*know"
+    ],
+    "responses": [
+      "I can help with: exam schedules, assignments, library hours, course registration, financial aid, campus facilities, and much more!",
+      "Ask me about: academic advising, grades, health services, housing, parking, technical support, and general university information!",
+      "I'm knowledgeable about courses, exams, assignments, campus facilities, student services, and administrative procedures!",
+      "I can assist with academic questions, campus navigation, service locations, deadlines, and general university information!"
+    ]
+  }
+}
